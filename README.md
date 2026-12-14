@@ -1,31 +1,46 @@
-# Personal Portfolio Website
+# Al-Amin Hossain Imon — Personal Portfolio
 
-A responsive personal portfolio website built with vanilla HTML, CSS, and JavaScript to showcase my projects, research, and experience in Data Science, Machine Learning, Computer Vision, and Robotics.
+A simple, text-first personal portfolio built with plain HTML, CSS, and JavaScript. It is designed for GitHub Pages and does not require Node.js, React, or a build step.
 
-🌐 **Live Demo:** [https://himukottra.github.io/portfolio-website/](https://himukottra.github.io/portfolio-website/)
+## Preview locally
 
----
+1. Open this folder in VS Code.
+2. Install the **Live Server** extension.
+3. Right-click `index.html` and choose **Open with Live Server**.
 
-## ✨ Features
+You can also open `index.html` directly in a browser, although Live Server is more convenient while editing.
 
-- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens.
-- **Projects & Research Showcase:** Highlights key technical builds, open-source repositories, and publications.
-- **Interactive UI:** Smooth navigation and dynamic elements powered by vanilla JavaScript.
-- **Fast & Lightweight:** Zero external framework bloat—pure static HTML, CSS, and JS hosted on GitHub Pages.
+## Add your photograph
 
-## 🛠️ Tech Stack
-
-- **HTML5** – Semantic structure and accessibility
-- **CSS3** – Custom styling, Flexbox/Grid layouts, and responsive media queries
-- **JavaScript (ES6+)** – Interactive components and DOM manipulation
-- **GitHub Pages** – Static site hosting and deployment
-
-## 📁 Project Structure
+Place a portrait image in the `assets` folder and name it `profile-photo.jpg`:
 
 ```text
-portfolio-website/
-├── index.html          # Main landing page
-├── css/                # Stylesheets
-├── js/                 # JavaScript files
-├── assets/             # Images, icons, and resume PDF
-└── README.md           # Project documentation
+assets/
+  favicon.svg
+  profile-photo.jpg
+```
+
+The image will appear in the introduction. If you use a different filename, update `photoUrl` in `data.js`.
+
+## Update your information
+
+Edit `data.js` to update:
+
+- `profile`: name, location, introduction, contact links, CV, and photo path.
+- `projects`: add, remove, or edit project entries.
+- `research`: update the research introduction, topics, and research entries.
+
+For each project, `codeUrl` and `projectUrl` are optional. For each research entry, `paperUrl` and `codeUrl` are optional. Leave a value as an empty string (`""`) to hide that link.
+
+## Publish with GitHub Pages
+
+1. Create a public repository named `YOUR-USERNAME.github.io`.
+2. Upload the contents of this folder to the repository root. `index.html` must be at the root, not inside another nested folder.
+3. Open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main` and folder `/(root)`, then save.
+6. Your website will be available at `https://YOUR-USERNAME.github.io/` after GitHub Pages finishes deploying.
+
+## Updating later
+
+Edit `data.js` locally and commit/push the change to GitHub, or edit `data.js` directly in the GitHub repository. GitHub Pages will publish the update automatically.

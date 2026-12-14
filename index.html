@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Al-Amin Hossain Imon's personal website — data science, machine learning, computer vision, and research.">
+  <meta name="theme-color" content="#fbfaf7">
+  <title>Al-Amin Hossain Imon</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-wrap">
+    <header class="site-header">
+      <a class="site-name" href="#top" id="site-name">Al-Amin Hossain Imon</a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="intro" id="top" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <p class="eyebrow" id="profile-location">Bangladesh</p>
+          <h1 id="intro-title">Hello, I'm <span id="profile-name">Al-Amin Hossain Imon</span>.</h1>
+          <p class="intro-kicker" id="profile-kicker">Data science · Machine learning · Computer vision</p>
+          <p class="intro-summary" id="profile-summary"></p>
+          <p class="intro-about" id="profile-about-lead"></p>
+          <p class="intro-about secondary-copy" id="profile-about-detail"></p>
+          <p class="profile-links" id="profile-links"></p>
+        </div>
+
+        <figure class="portrait" id="portrait-wrap">
+          <img id="profile-photo" src="assets/profile-photo.jpg" alt="Portrait of Al-Amin Hossain Imon">
+          <div class="portrait-placeholder" id="photo-placeholder" aria-hidden="true">AI</div>
+        </figure>
+      </section>
+
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <p class="section-intro">A selection of projects where I explore data, build models, and turn ideas into practical experiments.</p>
+        <div class="work-list" id="projects-list"></div>
+      </section>
+
+      <section class="content-section research-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h2 id="research-title">Research</h2>
+        </div>
+        <p class="section-intro" id="research-summary"></p>
+        <div class="topic-line" id="research-topics"></div>
+        <div class="work-list" id="research-list"></div>
+      </section>
+      <!-- Resume Section -->
+<section class="content-section resume-section"
+         id="resume"
+         aria-labelledby="resume-title">
+
+    <div class="section-heading">
+        <span class="section-number">03</span>
+        <h2 id="resume-title">Résumé</h2>
+    </div>
+
+    <p class="section-intro resume-intro">
+        A brief overview of my education, technical skills,
+        projects, and research experience.
+    </p>
+
+    <div class="resume-actions"
+         id="resume-links"
+         hidden>
+    </div>
+
+    <p class="resume-note" id="resume-note">
+        My résumé PDF will be available here soon.
+    </p>
+
+</section>
+    </main>
+
+    <footer class="site-footer">
+      <p id="contact-description">I'm happy to connect about data science opportunities, research collaboration, or interesting ideas.</p>
+      <div class="footer-links" id="footer-links"></div>
+      <p class="copyright">© <span id="current-year"></span> Al-Amin Hossain Imon</p>
+    </footer>
+  </div>
+</body>
+</html>
